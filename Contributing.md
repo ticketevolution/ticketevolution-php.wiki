@@ -1,0 +1,1 @@
+If you have contributions in code or patches that you would like to give back to the community to be shared with others we welcome them. Contact us at it+ticketevolution AT teamonetickets dot com to learn how.
