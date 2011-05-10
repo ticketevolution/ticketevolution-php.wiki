@@ -11,7 +11,7 @@ If you are switching from Event Inventory’s XML feed there are a few differenc
 <tr><td>Venue</td><td>Venue</td></tr>
 </table>
 
-Another major difference is that an Event Inventory Production relates to one or two Events via their unique IDs. The headliner or home team is referred to via the `EventID` for a Production, while an opening act or away team is referred to via the `OpponentEventID`.
+Another major difference is that an Event Inventory `Production` relates to one or two Events via their unique IDs. The headliner or home team is referred to via the `EventID` for a Production, while an opening act or away team is referred to via the `OpponentEventID`.
 
 Ticket Evolution has the ability to attach an infinite number of Performers to an Event. (Imagine having the entire lineup of Coachella performers being attached to the Coachella event, or all 8 teams of a March basketball tournament being attached to the single event.)
 
