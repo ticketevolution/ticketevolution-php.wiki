@@ -86,7 +86,7 @@ In this example, we search for any events with ‘World Series’ in the name.
     $options = array('page' => (int)1,
                      'per_page' => (int)10);
     
-    $results = $tevo->searchEvents($options);
+    $results = $tevo->searchEvents('World Series', $options);
     
     foreach ($results as $event) {
         echo $event->name . '<br />' . PHP_EOL;
