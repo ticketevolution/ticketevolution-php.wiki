@@ -10,5 +10,6 @@ The principal sponsor of the Ticket Evolution Framework for PHP is [Team One Tic
 1. [[Installation]]
 1. [[Ticketevolution_Webservice]]
 1. [[Ticketevolution_Date]]
+1. [[Sorting or removing query results]]
 1. [[Contributing]]
 1. [[Coding Standard]]
