@@ -1,4 +1,4 @@
-Both the Ticket Evolution Framework for PHP and Zend Framework require PHP 5. We recommend the most current release of PHP for critical security and performance enhancements, and currently supports PHP 5.2.4 or later.
+Both the Ticket Evolution Framework for PHP and Zend Framework require PHP 5.3. We recommend the most current release of PHP for critical security and performance enhancements.
 
 Although Ticket Evolution Framework for PHP and Zend Framework requires Zend Framework, it does not force you to fully utilize Zend Framework, nor does it force you to use any specific programming design pattern. To quote from the [Zend Framework overview](http://framework.zend.com/manual/en/introduction.overview.html):
 
