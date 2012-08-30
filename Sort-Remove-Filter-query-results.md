@@ -1,4 +1,3 @@
-
 ## Sorting Results
 If you wish to sort your results after you have retrieved them you want to use the `sortResults()` method of `Ticketevolution_Webservice_ResultSet`. You can sort the results on multiple properties such as by section, then by row then by price.
 
