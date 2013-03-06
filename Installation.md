@@ -17,7 +17,7 @@ You can structure your project any way you like as long as both the Zend and Tic
     |   |-- configs
     |   |   `-- application.ini
     |-- library (THIS FOLDER MUST BE IN YOUR include_path)
-    |   |-- Ticketevolution
+    |   |-- TicketEvolution
     |   `-- Zend
     |-- public
     |   |-- .htaccess
