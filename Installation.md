@@ -32,4 +32,4 @@ In this example, we show to to setup `Zend_Loader_Autoloader` to autoload your c
     $autoloader = Zend_Loader_Autoloader::getInstance();
     $autoloader->registerNamespace('Zend_');
     $autoloader->registerNamespace('Ticketevolution_');
-    $autoloader->setFallbackAutoloader(true);
+    $autoloader->setFallbackAutoloader(false);
