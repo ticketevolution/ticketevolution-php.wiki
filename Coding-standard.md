@@ -1,1 +1,1 @@
-The Ticket Evolution Framework for PHP with Zend Framework follows the [Zend Framework coding standards and naming conventions](http://framework.zend.com/manual/en/coding-standard.html).
+The Ticket Evolution PHP Client follows the [Zend Framework coding standards and naming conventions](http://framework.zend.com/manual/en/coding-standard.html).
