@@ -1,9 +1,9 @@
 ## Sorting Results
-If you wish to sort your results after you have retrieved them you want to use the `sortResults()` method of `Ticketevolution_Webservice_ResultSet`. You can sort the results on multiple properties such as by section, then by row then by price.
+If you wish to sort your results after you have retrieved them you want to use the `sortResults()` method of `TicketEvolution\Webservice\ResultSet`. You can sort the results on multiple properties such as by section, then by row then by price.
 
 #### Example #1 Sort ticket_groups results
 
-    $tevo = new Ticketevolution_Webservice($cfg['params']);
+    $tevo = new TicketEvolution\Webservice($cfg['params']);
 
     $options = array('event_id' => 136957);
 
@@ -57,13 +57,13 @@ One example of when you might wish to filter your results instead of `excludeRes
 
     $results = $tevo->listTicketgroups($options);
 
-    $featuredResults = new TicketEvolution_Webservice_ResultSet_Filter_TicketGroups_Featured($results, true);
+    $featuredResults = new TicketEvolution\Webservice\ResultSet\Filter\TicketGroups\Featured($results, true);
 
     foreach ($featuredResult as $ticketGroup) {
         // Display your FEATURED results here
     }
 
-    $nonFeaturedResults = new TicketEvolution_Webservice_ResultSet_Filter_TicketGroups_Featured($results, false);
+    $nonFeaturedResults = new TicketEvolution\Webservice\ResultSet\Filter\TicketGroups\Featured($results, false);
 
     foreach ($nonFeaturedResults as $ticketGroup) {
         // Display your NON-FEATURED results here
@@ -78,8 +78,8 @@ These filters are also “stackable” allowing you to combine multiple filters 
     $results = $tevo->listTicketgroups($options);
 
 
-    $inHandResults = new TicketEvolution_Webservice_ResultSet_Filter_TicketGroups_InHand($results, true);
-    $inHandEticketResults = new TicketEvolution_Webservice_ResultSet_Filter_TicketGroups_ETicket($inHandResults, true);
+    $inHandResults = new TicketEvolution\Webservice\ResultSet\Filter\TicketGroups\InHand($results, true);
+    $inHandEticketResults = new TicketEvolution\Webservice\ResultSet\Filter\TicketGroups\ETicket($inHandResults, true);
 
     foreach ($inHandEticketResults as $ticketGroup) {
         // Display your IN HAND, ETICKET results here
