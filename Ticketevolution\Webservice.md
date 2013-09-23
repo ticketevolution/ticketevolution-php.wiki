@@ -105,3 +105,48 @@ In this example, we retrieve a single performer (Rolling Stones) based upon thei
     foreach ($results as $performer) {
         echo $performer->name . '<br />' . PHP_EOL;
     }
+
+####Example #5 Exception Handling
+As of version 2.1.0 `Exception` handling has been improved to return different types of `Exception`s depending on what the problem is. in **ANY** place where you make an API call you should be catching and handling `Exception`s. Here’s an example:
+
+    $tevo = new Ticketevolution\Webservice($cfg['params']);
+    
+    $options = array(
+        'page' => (int) 1,
+        'per_page' => (int) 10
+    );
+    
+    try {
+        $results = $tevo->searchEvents('World Series', $options);
+    } catch(\TicketEvolution\ApiInvalidRequestException $e) {
+        // Invalid parameters were supplied
+
+        // Put something here to gracefully handle this situation
+
+    } catch (\TicketEvolution\ApiAuthenticationException $e) {
+        // Authentication with the API failed
+
+        // Put something here to gracefully handle this situation
+
+    } catch (\TicketEvolution\ApiConnectionException $e) {
+        // Network communication failed
+
+        // Put something here to gracefully handle this situation
+
+    } catch (\TicketEvolution\ApiException $e) {
+        // Something went wrong with the request
+
+        // Put something here to gracefully handle this situation
+
+    } catch (\Exception $e) {
+        // Something else happened, probably unrelated to TicketEvolution
+
+        // Put something here to gracefully handle this situation
+
+    }
+
+    
+    foreach ($results as $event) {
+        echo $event->name . '<br />' . PHP_EOL;
+    }
+
