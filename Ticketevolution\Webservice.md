@@ -1,8 +1,8 @@
-#Ticketevolution_Webservice
+#Ticketevolution\Webservice
 ## Introduction
-The `Ticketevolution_Webservice` is a simple API for using Ticket Evolution’s API web service. It has been designed to make utilizing the web service extremely simple.
+The `Ticketevolution\Webservice` is a simple client for using Ticket Evolution’s API web service. It has been designed to make utilizing the web service extremely simple.
 
-`Ticketevolution_Webservice` enables developers to retrieve information from all endpoints of the Ticket Evolution API. 
+`Ticketevolution\Webservice` enables developers to retrieve information from all endpoints of the Ticket Evolution API. 
 
 Examples include:
 
@@ -26,7 +26,7 @@ Examples include:
 
 As the API grows to include even more options, `Ticketevolution_Webservice` will be updated to include all new options.
 
-In order to use `Ticketevolution_Webservice`, you should already have a Ticket Evolution *API token* as well as a *secret key*. To get a key and for more information, please visit the [API Credentials section](http://exchange.ticketevolution.com/brokerage/credentials) of the Ticket Evolution Exchange web site.
+In order to use `Ticketevolution\Webservice`, you should already have a Ticket Evolution *API token* as well as a *secret key*. To get a key and for more information, please visit the [API Credentials section](https://settings.ticketevolution.com/brokerage/credentials) of the Ticket Evolution Settings app.
 
 >### Attention
 >Your Ticket Evolution API token and secret keys are linked to your Ticket Evolution identity, so take appropriate measures to keep them private. 
@@ -38,7 +38,7 @@ In this example, we search for performers with ‘Chris’ in the name.
     $cfg['params']['apiToken'] = (string) 'TEVO_API_TOKEN';
     $cfg['params']['secretKey'] = (string) 'TEVO_SECRET_KEY';
     
-    $tevo = new Ticketevolution_Webservice($cfg['params']);
+    $tevo = new Ticketevolution\Webservice($cfg['params']);
     
     $options = array('page' => 1,
                      'per_page' => 10);
@@ -49,14 +49,14 @@ In this example, we search for performers with ‘Chris’ in the name.
         echo $performer->name . '<br />' . PHP_EOL;
     }
 > Note:
->Note: You may instantiate the `Ticketevolution_Webservice` object by passing an associative array of options as shown above or by passing a `Zend_Config` object. 
+>Note: You may instantiate the `Ticketevolution\Webservice` object by passing an associative array of options as shown above or by passing a `Zend_Config` object. 
 
 ## Types of Methods
-Currently there are three main types of methods in `Ticketevolution_Webservice`: `List`, `Search` and `Show`. You will find that each method name is a combination of the method type and the resource you are querying such as `listBrokers()`, `searchEvents()` and `showVenue()`.
+Currently there are three main types of methods in `Ticketevolution\Webservice`: `List`, `Search` and `Show`. You will find that each method name is a combination of the method type and the resource you are querying such as `listBrokers()`, `searchEvents()` and `showVenue()`.
 
 Refer to the [Ticket Evolution API documentation](http://api.ticketevolution.com/) to see what possible key/values are returned for each operation.
 
-Any results which include a date or datetime will return that value as a `[[Ticketevolution_Date]]` object which extends the standard [`Zend_Date`](http://framework.zend.com/manual/en/zend.date.html) object, making it very simple to display or compare dates and times in any format.
+Any results which include a date or datetime will return that value as a `[[Ticketevolution\Date]]` object which extends the standard [`Zend_Date`](http://framework.zend.com/manual/en/zend.date.html) object, making it very simple to display or compare dates and times in any format.
 
 ### list*() Methods
 `List*()` methods generally return multiple results based upon the specific method and return results based upon the parameters supplied. See the [Ticket Evolution API documentation](http://api.ticketevolution.com/) to see what parameters are valid for each method.
@@ -64,7 +64,7 @@ Any results which include a date or datetime will return that value as a `[[Tick
 #### Example #2 List Venues
 In this example, we return a list of venues. We return 25 venues starting with the 51st venue available.
 
-    $tevo = new Ticketevolution_Webservice($cfg['params']);
+    $tevo = new Ticketevolution\Webservice($cfg['params']);
     
     $options = array('page' => 3,
                      'per_page' => 25);
@@ -81,7 +81,7 @@ In this example, we return a list of venues. We return 25 venues starting with t
 ####Example #3 Search For Events
 In this example, we search for any events with ‘World Series’ in the name.
 
-    $tevo = new Ticketevolution_Webservice($cfg['params']);
+    $tevo = new Ticketevolution\Webservice($cfg['params']);
     
     $options = array('page' => (int)1,
                      'per_page' => (int)10);
@@ -98,7 +98,7 @@ In this example, we search for any events with ‘World Series’ in the name.
 #### Example #4 Show a Performer by ID
 In this example, we retrieve a single performer (Rolling Stones) based upon their unique ID (9688).
 
-    $tevo = new Ticketevolution_Webservice($cfg['params']);
+    $tevo = new Ticketevolution\Webservice($cfg['params']);
     
     $results = $tevo->showPerformer(9688);
     
