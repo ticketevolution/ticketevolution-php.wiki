@@ -1,0 +1,1 @@
+The documentation has been moved from the wiki to [Documentation.md](https://github.com/ticketevolution/ticketevolution-php/blob/master/Documentation.md).
